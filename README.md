@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/release-2.0.16-8b5cf6?style=flat-square" alt="Release 2.0.16">
+  <img src="https://img.shields.io/badge/release-2.0.17-8b5cf6?style=flat-square" alt="Release 2.0.17">
   <img src="https://img.shields.io/badge/KSP-1.12.5-64748b?style=flat-square" alt="KSP 1.12.5">
-  <img src="https://img.shields.io/badge/human--reviewed-423_mods_%2B_Stock-14b8a6?style=flat-square" alt="423 mod packages and Stock reviewed by a human">
-  <img src="https://img.shields.io/badge/register-2026--12--09-22c55e?style=flat-square" alt="Verification register dated December 9, 2026">
+  <img src="https://img.shields.io/badge/human--reviewed-476_mods_%2B_Stock-14b8a6?style=flat-square" alt="476 mod packages and Stock reviewed by a human">
+  <img src="https://img.shields.io/badge/register-2026--12--10-22c55e?style=flat-square" alt="Verification register dated December 10, 2026">
   <a href="#ai-disclosure"><img src="https://img.shields.io/badge/AI_code-2%25_estimated-8b5cf6?style=flat-square" alt="Estimated AI-generated code 2 percent"></a>
   <a href="#ai-disclosure"><img src="https://img.shields.io/badge/AI_tests-72%25_estimated-a78bfa?style=flat-square" alt="Estimated AI-generated tests 72 percent"></a>
 </p>
@@ -34,10 +34,10 @@
 
 ## What’s new
 
-- **Expanded mod support.** ShineFix 2.0.16 adds 53 CKAN packages and includes optical fixes for 171 unique parts. [Package breakdown](docs/SUPPORT-SINCE-2.0.15.md)
-- **Solar panel and window reflections.** The human review register covers **423 mod packages and Stock**. [Human verification register](docs/support/human-tested.tsv)
+- **Expanded mod support.** ShineFix 2.0.17 adds 53 manually reviewed CKAN package entries. [Package breakdown](docs/SUPPORT-SINCE-2.0.16.md)
+- **Solar panel and window reflections.** The human review register covers **476 mod packages and Stock**. [Human verification register](docs/support/human-tested.tsv)
 
-[ShineFix 2.0.16 release notes](https://github.com/rockmeowstar/KSP_ShineFix/releases/tag/2.0.16)
+[ShineFix 2.0.17 release notes](https://github.com/rockmeowstar/KSP_ShineFix/releases/tag/2.0.17)
 - **Kerbal helmet reflections in the main menu.** Helmet visors reflect their surroundings both in the menu and in gameplay.
 - **Smoother boarding.** Small fixes reduce the hitch when Kerbals board a cabin. ShineFix updates the affected crew and reuses cabin geometry when it can.
 - **Transparent windows for cabins and science modules.** See cockpit and lab interiors through their reflective glass.
