@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/release-2.0.18-8b5cf6?style=flat-square" alt="Release 2.0.18">
+  <img src="https://img.shields.io/badge/release-2.0.19-8b5cf6?style=flat-square" alt="Release 2.0.19">
   <img src="https://img.shields.io/badge/KSP-1.12.5-64748b?style=flat-square" alt="KSP 1.12.5">
-  <img src="https://img.shields.io/badge/human--reviewed-513_mods_%2B_Stock-14b8a6?style=flat-square" alt="513 mod packages and Stock reviewed by a human">
+  <img src="https://img.shields.io/badge/human--reviewed-536_mods_%2B_Stock-14b8a6?style=flat-square" alt="536 mod packages and Stock reviewed by a human">
   <img src="https://img.shields.io/badge/register-2026--12--11-22c55e?style=flat-square" alt="Verification register dated December 11, 2026">
   <a href="#ai-disclosure"><img src="https://img.shields.io/badge/AI_code-2%25_estimated-8b5cf6?style=flat-square" alt="Estimated AI-generated code 2 percent"></a>
   <a href="#ai-disclosure"><img src="https://img.shields.io/badge/AI_tests-72%25_estimated-a78bfa?style=flat-square" alt="Estimated AI-generated tests 72 percent"></a>
@@ -27,6 +27,7 @@
 
 <p align="center">
   <a href="https://rockmeowstar.github.io/KSP_ShineFix/support/">Support catalog</a> ·
+  <a href="https://rockmeowstar.github.io/KSP_ShineFix/support/roll.html">Support roll</a> ·
   <a href="https://rockmeowstar.github.io/KSP_ShineFix/gallery.html">Screenshot gallery</a> ·
   <a href="https://rockmeowstar.github.io/KSP_ShineFix/support/evidence.html">Verification evidence</a> ·
   <a href="https://github.com/rockmeowstar/KSP_ShineFix/tree/legacy_shinefix">Legacy ShineFix</a>
@@ -34,10 +35,10 @@
 
 ## What’s new
 
-- **Expanded mod support.** ShineFix 2.0.18 adds 37 manually reviewed CKAN packages. [Package breakdown](docs/SUPPORT-SINCE-2.0.17.md)
-- **Solar panel and window reflections.** The human review register covers **513 mod packages and Stock**. [Human verification register](docs/support/human-tested.tsv)
+- **Expanded mod support.** ShineFix 2.0.19 adds 23 manually reviewed CKAN packages. [Package breakdown](docs/support/release-2.0.19.html)
+- **Solar panel and window reflections.** The human review register covers **536 mod packages and Stock**. [Human verification register](docs/support/human-tested.tsv)
 
-[ShineFix 2.0.18 release notes](https://github.com/rockmeowstar/KSP_ShineFix/releases/tag/2.0.18)
+[ShineFix 2.0.19 release notes](https://github.com/rockmeowstar/KSP_ShineFix/releases/tag/2.0.19)
 - **Kerbal helmet reflections in the main menu.** Helmet visors reflect their surroundings both in the menu and in gameplay.
 - **Smoother boarding.** Small fixes reduce the hitch when Kerbals board a cabin. ShineFix updates the affected crew and reuses cabin geometry when it can.
 - **Transparent windows for cabins and science modules.** See cockpit and lab interiors through their reflective glass.
