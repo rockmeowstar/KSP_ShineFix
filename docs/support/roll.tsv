@@ -125,10 +125,9 @@ Integration folder	Supported mod	Updated parts
 131_KerbalTubes	Kerbal Tubes	16
 132_KerbalReusabilityExpansion	Kerbal Reusability Expansion	1
 133_KerbalTractorBeam	Kerbal Tractor Beam	1
-134_Kerbalism	Kerbalism	3
-134_Kerbalism	Kerbalism - LRTR Config	3
-134_Kerbalism	Kerbalism Modular Science (ScienceOnly)	3
-134_Kerbalism	SIMPLEX Kerbalism	3
+134_Kerbalism	Kerbalism	2
+134_Kerbalism	Kerbalism - LRTR Config	2
+134_Kerbalism	Kerbalism Modular Science (ScienceOnly)	2
 135_KerBalloons	KerBalloons Continued	1
 136_Kerbonov	Kerbonov Kn-2 Cockpit Module	4
 137_KipDockingPorts	KipDockingPorts	4
@@ -198,9 +197,6 @@ Integration folder	Supported mod	Updated parts
 199_RoverPack	Near Future Rovers (NFR) by V2 Industries by MichaelV2.0	6
 200_NirssonKermansCameras	NirssonKermansCameras	2
 201_NovaPunchRebalanced	NovaPunch Rebalanced	2
-201_NovaPunchRebalanced	NovaPunchRebalanced Freyja	1
-201_NovaPunchRebalanced	NovaPunchRebalanced Odin	3
-201_NovaPunchRebalanced	NovaPunchRebalanced Thor	1
 202_NuriLaunchExpansion	NuriLaunchExpansion	1
 203_OctosatContinued	OctoSat Continued	1
 204_OldPartsRedux	Old Parts Redux	8
@@ -218,20 +214,6 @@ Integration folder	Supported mod	Updated parts
 216_FASTCORPAutogarage	FASTCORP Autogarage	18
 217_RealChinasAstronomySatellitePack	RCAS (Real China's Astronomy Satellites Pack)	10
 218_RecycledParts	Recycled Parts	10
-218_RecycledParts	Recycled Parts Atomic Age	0
-218_RecycledParts	Recycled Parts BDM Mk22 Lightning	2
-218_RecycledParts	Recycled Parts Farscape	0
-218_RecycledParts	Recycled Parts FTmN Atomic Rockets	0
-218_RecycledParts	Recycled Parts FTmN Improved Atomic Rockets	0
-218_RecycledParts	Recycled Parts KAL-9000	1
-218_RecycledParts	Recycled Parts LVN Clusters	0
-218_RecycledParts	Recycled Parts Mk2 Essentials	0
-218_RecycledParts	Recycled Parts Mk2 KIS Containers	0
-218_RecycledParts	Recycled Parts Mk2 Lightning	1
-218_RecycledParts	Recycled Parts Mk2 Solar Batteries	2
-218_RecycledParts	Recycled Parts Origami Foldable Assets	0
-218_RecycledParts	Recycled Parts RSCapsuledyne	3
-218_RecycledParts	Recycled Parts Spare Parts	1
 219_Space199950thAnniversary	Space 1999 50th Anniversary	5
 220_ResearchBodies	ResearchBodies	1
 221_SpaceProbesSharp	SpaceProbesSharp	1
@@ -257,14 +239,12 @@ Integration folder	Supported mod	Updated parts
 241_TheMartian	TheMartian	33
 242_RustyStarRockets	Rusty Star Rockets (RSR) by Gaga X	12
 243_StarshipExpansionProject	Starship Expansion Project	0
-243_StarshipExpansionProject	Starship Expansion Project IVA	0
 244_VenNewParts	Ven's New Parts	2
 245_MicroSatRevived	The SSR MicroSat: 0.35m Probe Parts Revived	1
 246_SterlingWorldPower	Sterling World Power	5
 247_StarstroSpaceSystems	StarstroSpaceSystems- Stocklike Shuttle payloads and hopefully more	1
 248_VenStockPartRevamp	Ven's Stock Part Revamp	13
 249_RP1	Realistic Progression One (RP-1)	2
-249_RP1	RO Tanks	0
 250_SmallRockets	Small Rockets	6
 251_SterlingUtilities	Sterling Utilities	1
 252_StockScaleSeaDragon	Stock Scale Sea Dragon	1
@@ -285,6 +265,22 @@ Integration folder	Supported mod	Updated parts
 267_NOVAInterstellar	N.O.V.A.´s interstellars!	1
 268_ROPlanesPlus	ROPlanes+	10
 269_MarsScienceLab	Mars Science Lab	1
+270_NovaPunchRebalancedFreyja	NovaPunchRebalanced Freyja	1
+271_NovaPunchRebalancedOdin	NovaPunchRebalanced Odin	3
+272_NovaPunchRebalancedThor	NovaPunchRebalanced Thor	1
+273_RecycledPartsBDMk22Lightning	Recycled Parts BDM Mk22 Lightning	2
+274_RecycledPartsMk2Lightning	Recycled Parts Mk2 Lightning	1
+275_RecycledPartsRSCapsuledyne	Recycled Parts RSCapsuledyne	3
+276_RecycledPartsMk2SolarBatteries	Recycled Parts Mk2 Solar Batteries	2
+277_RecycledPartsKal9000	Recycled Parts KAL-9000	1
+278_RecycledPartsSpareParts	Recycled Parts Spare Parts	1
+279_SIMPLEXKerbalism	SIMPLEX Kerbalism	3
+281_ROTanks	RO Tanks	0
+282_MoreAirplaneParts	More Airplane Parts	7
+283_MoreAirplanePartsRedux	MoreAirplaneParts Redux	4
+284_AviationCockpits	Aviation Cockpits	8
+285_GenericInlineCockpits	Generic Inline Cockpits remade	7
+286_Mk1PrototypeCockpit	Mk1 Prototype Cockpit	1
 —	'Project Orion' Nuclear Pulse Engine	0
 —	Ablative-Airbrake	0
 —	Additional Spin Drives	0
@@ -360,7 +356,6 @@ Integration folder	Supported mod	Updated parts
 —	IXSWarpship for Blueshift	0
 —	J-20R	0
 —	Jack-O'-Lantern!	0
-—	JerichoBDB — Cylindrical Launch System & JARVIS Autopilot for KSP	10
 —	JetForge	0
 —	Karbonite	0
 —	KARE	0
@@ -452,6 +447,14 @@ Integration folder	Supported mod	Updated parts
 —	RealBalloons	0
 —	RealBattery Recharged	0
 —	RealChute Parachute Systems	0
+—	Recycled Parts Atomic Age	0
+—	Recycled Parts Farscape	0
+—	Recycled Parts FTmN Atomic Rockets	0
+—	Recycled Parts FTmN Improved Atomic Rockets	0
+—	Recycled Parts LVN Clusters	0
+—	Recycled Parts Mk2 Essentials	0
+—	Recycled Parts Mk2 KIS Containers	0
+—	Recycled Parts Origami Foldable Assets	0
 —	Red Frontier - Chapter 1	0
 —	Refurbished Armory	0
 —	RemoteTech Redev Antennas	0
@@ -485,6 +488,7 @@ Integration folder	Supported mod	Updated parts
 —	Spherical and Toroidal Tank Pack	0
 —	SSTO Project	0
 —	Standard Propulsion Systems	0
+—	Starship Expansion Project IVA	0
 —	Starship Landing Legs	0
 —	Starship Launch Expansion	0
 —	Starship Pad Modernization	0
@@ -536,3 +540,4 @@ Integration folder	Supported mod	Updated parts
 —	Wernher: Rocket Works	0
 —	Whippled	0
 —	Ziegler Launch System	1
+Optional/280_JerichoBDB	JerichoBDB — Cylindrical Launch System & JARVIS Autopilot for KSP	10
