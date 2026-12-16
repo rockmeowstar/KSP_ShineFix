@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SOCK cockpit glass after a paint change | ShineFix 2.0.25</title>
+  <link rel="stylesheet" href="support.css">
+  <style>
+    .comparison { max-width: 1450px; margin: auto; padding: 1.5rem; }
+    .frames { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    figure { margin: 0; }
+    img { display: block; width: 100%; height: auto; }
+    figcaption { padding: .6rem 0; }
+    @media (max-width: 680px) { .frames { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main class="comparison">
+    <nav aria-label="Support"><a href="index.html">Support</a></nav>
+    <h1>SOCK cockpit glass after a paint change</h1>
+    <p>Columbia forward fuselage, first paint change in the Spaceplane Hangar. Both runs used KSP 1.12.5 with Shuttle Payload Delivery Systems and Buran Orbiter Construction Kit installed.</p>
+    <div class="frames">
+      <figure>
+        <a href="sock-window-refresh-2.0.25-frames/before.png"><img src="sock-window-refresh-2.0.25-frames/before.png" width="1280" height="800" alt="Columbia cockpit with opaque blue windows on ShineFix 2.0.24"></a>
+        <figcaption><strong>Before · 2.0.24 · 80% opacity.</strong> The first capture showed opaque panes. The renderer was still using the native shader.</figcaption>
+      </figure>
+      <figure>
+        <a href="sock-window-refresh-2.0.25-frames/after.png"><img src="sock-window-refresh-2.0.25-frames/after.png" width="1280" height="800" alt="Columbia cockpit windows reflecting the hangar on ShineFix 2.0.25"></a>
+        <figcaption><strong>After · 2.0.25 · 80% opacity.</strong> The glass reflected the hangar at the first measurement after the paint change.</figcaption>
+      </figure>
+    </div>
+    <p>The camera angles differ slightly because the baseline capture fell back to framing the fuselage when the ShineFix pane was unavailable.</p>
+    <h2>Reflection and interior checks on 2.0.25</h2>
+    <div class="frames">
+      <figure>
+        <a href="sock-window-refresh-2.0.25-frames/reflection-off.png"><img loading="lazy" src="sock-window-refresh-2.0.25-frames/reflection-off.png" width="1280" height="800" alt="Columbia windows at 80 percent opacity with the pane reflection temporarily turned off"></a>
+        <figcaption><strong>80% opacity, reflection disabled for the test.</strong> Toggling the reflection at a fixed camera angle produced a reversible change on 1,827 sampled window pixels.</figcaption>
+      </figure>
+      <figure>
+        <a href="sock-window-refresh-2.0.25-frames/after-20.png"><img loading="lazy" src="sock-window-refresh-2.0.25-frames/after-20.png" width="1280" height="800" alt="Columbia cockpit instruments visible through the glass at 20 percent opacity"></a>
+        <figcaption><strong>20% opacity, reflection enabled.</strong> The cockpit instruments are visible through the glass.</figcaption>
+      </figure>
+    </div>
+    <p>The first run of the release archive had an unstable Columbia reflection sample. The repeat run shown here passed all 12 checks across six variants in the hangar and on the runway.</p>
+    <p><a href="https://github.com/rockmeowstar/KSP_ShineFix/releases/tag/2.0.25">ShineFix 2.0.25 release</a></p>
+  </main>
+</body>
+</html>
