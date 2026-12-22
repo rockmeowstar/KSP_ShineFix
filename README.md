@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/release-2.0.26-8b5cf6?style=flat-square" alt="Release 2.0.26">
+  <img src="https://img.shields.io/badge/release-2.0.27-8b5cf6?style=flat-square" alt="Release 2.0.27">
   <img src="https://img.shields.io/badge/KSP-1.12.5-64748b?style=flat-square" alt="KSP 1.12.5">
   <img src="https://img.shields.io/badge/human--reviewed-541_mods_%2B_Stock-14b8a6?style=flat-square" alt="541 mod packages and Stock reviewed by a human">
   <img src="https://img.shields.io/badge/register-2026--12--11-22c55e?style=flat-square" alt="Verification register dated December 11, 2026">
@@ -35,11 +35,11 @@
 
 ## What’s new
 
-- **2.0.26 fixes.** Restores native editor opacity, SOCK cockpit glazing, and Bluedog per-cell solar reflections, and clips rotating interiors to their cabin bounds.
+- **2.0.27 fixes.** Restores native editor material ownership and fixes missing interior walls in the Mk3 Inline Command Bridge.
 - **Expanded mod support in 2.0.20.** Added 27 manually reviewed cockpits from five mods. [Cockpit review](docs/support/release-2.0.20.html)
 - **Solar panel and window reflections.** The human review register covers **541 mod packages and Stock**. [Human verification register](docs/support/human-tested.tsv)
 
-[ShineFix 2.0.26 release notes](https://github.com/rockmeowstar/KSP_ShineFix/releases/tag/2.0.26)
+[ShineFix 2.0.27 release notes](https://github.com/rockmeowstar/KSP_ShineFix/releases/tag/2.0.27)
 - **Kerbal helmet reflections in the main menu.** Helmet visors reflect their surroundings both in the menu and in gameplay.
 - **Smoother boarding.** Small fixes reduce the hitch when Kerbals board a cabin. ShineFix updates the affected crew and reuses cabin geometry when it can.
 - **Transparent windows for cabins and science modules.** See cockpit and lab interiors through their reflective glass.
