@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/release-2.0.28-8b5cf6?style=flat-square" alt="Release 2.0.28">
+  <img src="https://img.shields.io/badge/release-2.0.29-8b5cf6?style=flat-square" alt="Release 2.0.29">
   <img src="https://img.shields.io/badge/KSP-1.12.5-64748b?style=flat-square" alt="KSP 1.12.5">
   <img src="https://img.shields.io/badge/human--reviewed-541_mods_%2B_Stock-14b8a6?style=flat-square" alt="541 mod packages and Stock reviewed by a human">
   <img src="https://img.shields.io/badge/register-2026--12--11-22c55e?style=flat-square" alt="Verification register dated December 11, 2026">
@@ -35,11 +35,11 @@
 
 ## What’s new
 
-- **2.0.28 fixes.** Fixes detached crew compartment materials, fairing hover restoration, and legacy SOCKrepainted Enterprise glazing.
+- **2.0.29 Linux and macOS preview.** Adds platform-specific shaders and corrects black hulls on Linux OpenGL. Windows keeps the existing Direct3D 11 shaders.
 - **Expanded mod support in 2.0.20.** Added 27 manually reviewed cockpits from five mods. [Cockpit review](docs/support/release-2.0.20.html)
 - **Solar panel and window reflections.** The human review register covers **541 mod packages and Stock**. [Human verification register](docs/support/human-tested.tsv)
 
-[ShineFix 2.0.28 release notes](https://github.com/rockmeowstar/KSP_ShineFix/releases/tag/2.0.28)
+[ShineFix 2.0.29 release notes](https://github.com/rockmeowstar/KSP_ShineFix/releases/tag/2.0.29)
 - **Kerbal helmet reflections in the main menu.** Helmet visors reflect their surroundings both in the menu and in gameplay.
 - **Smoother boarding.** Small fixes reduce the hitch when Kerbals board a cabin. ShineFix updates the affected crew and reuses cabin geometry when it can.
 - **Transparent windows for cabins and science modules.** See cockpit and lab interiors through their reflective glass.
@@ -96,6 +96,8 @@ And many other wonderful, surprising mods in the [full screenshot gallery](https
 ## Runtime requirements
 
 The verified target is **KSP 1.12.5 on Windows x64 with Direct3D 11**. Install [HarmonyKSP](https://github.com/KSPModdingLibs/HarmonyKSP), [ModuleManager](https://github.com/sarbian/ModuleManager), and [Deferred](https://github.com/LGhassen/Deferred) with its required shader loader [Shabby](https://github.com/KSPModdingLibs/Shabby).
+
+**Linux and macOS preview.** Copy the 000_ShineFixDynamic folder into GameData and preserve filename case. Use OpenGL Core (`-force-glcore`) with Deferred 1.3.5.0. Linux was tested on an isolated Unity Linux player with software rendering. Mac bundles have been cross-compiled for OpenGL Core and Metal. Testing on a Mac is pending. Deferred 1.3.5.0 has no Metal or Vulkan shaders.
 
 [Through The Eyes of a Kerbal](https://github.com/FirstPersonKSP/Through-The-Eyes) is needed for the optional first-person EVA controls.
 
