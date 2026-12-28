@@ -205,7 +205,7 @@ Integration folder	Supported mod	Updated parts
 207_NehemiahInc	Orbital Material Science	5
 208_OrbitalTug	Orbital Utility Vehicle Updated	1
 209_OrbitalColony	OrbitalColony	6
-210_PLANA	PLANA - Proxi's Launchers And Aircraft	2
+210_PLANA	PLANA - Proxi's Launchers And Aircraft	3
 211_PartOverhauls	Porkjet's Part Overhauls	1
 212_PrakasaAeroworks	Prakasa Aeroworks	21
 213_PsiWedge	Psi Wedge	5
@@ -282,6 +282,17 @@ Optional/280_JerichoBDB	JerichoBDB — Cylindrical Launch System & JARVIS Autopi
 284_AviationCockpits	Aviation Cockpits	8
 285_GenericInlineCockpits	Generic Inline Cockpits remade	7
 286_Mk1PrototypeCockpit	Mk1 Prototype Cockpit	1
+287_SODA	SuperOrbitalDesignAssembly (SODA)	1
+288_TalisarParts	Talisar Parts	1
+289_KerbalAirforceProgram	Kerbal Airforce Program	2
+290_Relab	Relab	2
+291_Jupiter1998	Jupiter 1998 — Lost in Space (1998), Jupiter 1 & Jupiter 2	1
+292_VicesFuges	Vices Fuges!	10
+293_BrazilianRockets	Brazilian Rockets	4
+294_Caelus	CAELUS	8
+295_ProjectStarCraft	Project StarCraft	12
+296_SoyuzTMA	Soyuz TMA and R7 — Fixed for KSP 1.12.5	3
+297_KerbalMegastructures	KerbalMegastructures	1
 —	'Project Orion' Nuclear Pulse Engine	0
 —	Ablative-Airbrake	0
 —	Additional Spin Drives	0
@@ -299,6 +310,7 @@ Optional/280_JerichoBDB	JerichoBDB — Cylindrical Launch System & JARVIS Autopi
 —	AugmentedReality	0
 —	Autophage Propulsion Mod	0
 —	B9 Aerospace Procedural Wings - Fork	0
+—	BDArmory Lite	0
 —	BDB Extension: RL-10E-1	0
 —	BDNukes	0
 —	Benjee10 sharedAssets	0
@@ -307,6 +319,7 @@ Optional/280_JerichoBDB	JerichoBDB — Cylindrical Launch System & JARVIS Autopi
 —	BOMPs	0
 —	BonVoyage /L	0
 —	BREAD - Bruno's Rocket Emporium And Designs	0
+—	CargoBIRDS | Stockalike Cygnus Spacecraft	0
 —	Chemical Core	0
 —	Comfortable Landing	0
 —	Conformal Decals	0
@@ -338,6 +351,7 @@ Optional/280_JerichoBDB	JerichoBDB — Cylindrical Launch System & JARVIS Autopi
 —	evil-neuro-sama in ksp!	0
 —	Explosive Decouplers	0
 —	Express Install Realism Overhaul/Realistic Progression 1 (RO/RP-1)	0
+—	Far Future Weaponry	0
 —	Far Horizons Science	0
 —	FBG's Long Tether/Cables & Stronger Servo	0
 —	Flexible Docking	0
@@ -358,6 +372,8 @@ Optional/280_JerichoBDB	JerichoBDB — Cylindrical Launch System & JARVIS Autopi
 —	J-20R	0
 —	Jack-O'-Lantern!	0
 —	JetForge	0
+—	KaioSpace3	0
+—	KAL/S	0
 —	Karbonite	0
 —	KARE	0
 —	Kerbal Advanced Defense Reborn	0
@@ -366,6 +382,7 @@ Optional/280_JerichoBDB	JerichoBDB — Cylindrical Launch System & JARVIS Autopi
 —	Kerbal DOOM	0
 —	Kerbal Dust Experiment	0
 —	Kerbal Foundries Continued	0
+—	Kerbal Guidance Systems	0
 —	Kerbal Hacks: Asphalt Tiles	0
 —	Kerbal Hacks: Asphalt Tiles - Welded Parts	0
 —	"Kerbal Hacks: Droptank ""Wrapper"""	0
@@ -385,12 +402,14 @@ Optional/280_JerichoBDB	JerichoBDB — Cylindrical Launch System & JARVIS Autopi
 —	KIU Chinese Launch Vehicle Pack (real scale)	0
 —	Kiwi Tech Tree Overhaul Continued	0
 —	Kreegland Industrial Repurposing	0
+—	KSP AI Corporation	0
 —	KSP ExtendedAntennaProgression	0
 —	KSP WarpDrive	0
 —	Labradoodle	0
 —	Landertrons	0
 —	Launch Escape System	0
 —	LAZR	0
+—	LoftForge	0
 —	Luhat Orbital Products - Fuel Cells	0
 —	Magic Smoke Industries Infernal Robotics - Legacy Parts	0
 —	MandatoryRCS Part Pack	0
@@ -462,6 +481,7 @@ Optional/280_JerichoBDB	JerichoBDB — Cylindrical Launch System & JARVIS Autopi
 —	ReStock Extra - Rigid Legs	0
 —	Retractable Lifting Surface Module	0
 —	Retracting/vectoring engines, Critter Crawler	0
+—	RFA One	0
 —	RMC TuneUp v1.1	0
 —	RO Engines	0
 —	RO Heatshields	0
@@ -472,6 +492,7 @@ Optional/280_JerichoBDB	JerichoBDB — Cylindrical Launch System & JARVIS Autopi
 —	RP-1 Full Thrust (DISCONTINUED)	0
 —	RP-1 Legacy Version	0
 —	RSS Adapter	0
+—	Rubber Boat	0
 —	Sea Dragon (SEA) by NecroBones	0
 —	SETI-Rebalance MaterialsBay & MysteryGoo	0
 —	Shuttle Payload Delivery Systems	0
@@ -495,6 +516,8 @@ Optional/280_JerichoBDB	JerichoBDB — Cylindrical Launch System & JARVIS Autopi
 —	Starship Pad Modernization	0
 —	Starship Test Stands	0
 —	Starship Transport Stands	0
+—	Statio Caelestis Aromata	0
+—	Sterling Communication	0
 —	Sterling Electrics	0
 —	Sterling Electrics - Fuel Cells	0
 —	Sterling Engines - Antimatter	0
@@ -535,6 +558,7 @@ Optional/280_JerichoBDB	JerichoBDB — Cylindrical Launch System & JARVIS Autopi
 —	USI Asteroid Recycling Technologies	0
 —	USI Core	0
 —	Ven's Stock Part Revamp Core	0
+—	Vices nuclear slop	0
 —	Volumetric Vapor Cones	0
 —	Wacapella	0
 —	Watts Left	0
