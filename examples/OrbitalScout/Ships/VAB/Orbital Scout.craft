@@ -1,0 +1,151 @@
+ship = Orbital Scout
+version = 1.12.5
+description = One-seat ShineFix material demonstrator. Vacuum demonstrator. Use a booster for atmospheric ascent.
+type = VAB
+size = 1.91,3.1805,1.72
+persistentId = 2103001
+rot = 0,0,0,1
+missionFlag = Squad/Flags/default
+vesselType = Ship
+PART
+{
+    part = OSCabin_4203010001
+    partName = Part
+    persistentId = 2103010
+    pos = 0,15,0
+    attPos = 0,0,0
+    attPos0 = 0,15,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = False
+    istg = -1
+    resPri = 0
+    dstg = 0
+    sidx = -1
+    sqor = -1
+    sepI = -1
+    attm = 0
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    link = OSTank_4203010002
+    attN = bottom,OSTank_4203010002_0|-0.625|0
+}
+PART
+{
+    part = OSTank_4203010002
+    partName = Part
+    persistentId = 2103011
+    pos = 0,13.81975,0
+    attPos = 0,0,0
+    attPos0 = 0,-1.18025,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = False
+    istg = -1
+    resPri = 0
+    dstg = 0
+    sidx = -1
+    sqor = -1
+    sepI = -1
+    attm = 0
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    attN = top,OSCabin_4203010001_0|0.55525|0
+    link = OSWing_4203010003
+    attN = wing,OSWing_4203010003_0.625|0|0
+    link = OSRadialTank_4203010004
+    attN = side,OSRadialTank_4203010004_-0.625|0|0
+    link = OSEngine_4203010005
+    attN = bottom,OSEngine_4203010005_0|-0.55525|0
+}
+PART
+{
+    part = OSWing_4203010003
+    partName = Part
+    persistentId = 2103012
+    pos = 0.664,13.81975,0
+    attPos = 0,0,0
+    attPos0 = 0.664,0,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = False
+    istg = -1
+    resPri = 0
+    dstg = 0
+    sidx = -1
+    sqor = -1
+    sepI = -1
+    attm = 0
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    attN = mount,OSTank_4203010002_-0.039|0|0
+}
+PART
+{
+    part = OSRadialTank_4203010004
+    partName = Part
+    persistentId = 2103013
+    pos = -0.937,13.81975,0
+    attPos = 0,0,0
+    attPos0 = -0.937,0,0
+    rot = 0,1,0,0
+    attRot = 0,0,0,1
+    attRot0 = 0,1,0,0
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = False
+    istg = -1
+    resPri = 0
+    dstg = 0
+    sidx = -1
+    sqor = -1
+    sepI = -1
+    attm = 0
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    attN = mount,OSTank_4203010002_-0.312|0|0
+}
+PART
+{
+    part = OSEngine_4203010005
+    partName = Part
+    persistentId = 2103014
+    pos = 0,12.8645,0
+    attPos = 0,0,0
+    attPos0 = 0,-0.95525,0
+    rot = 0,0,0,1
+    attRot = 0,0,0,1
+    attRot0 = 0,0,0,1
+    mir = 1,1,1
+    symMethod = Radial
+    autostrutMode = Off
+    rigidAttachment = False
+    istg = -1
+    resPri = 0
+    dstg = 0
+    sidx = -1
+    sqor = -1
+    sepI = -1
+    attm = 0
+    modCost = 0
+    modMass = 0
+    modSize = 0,0,0
+    attN = top,OSTank_4203010002_0|0.4|0
+}
